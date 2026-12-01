@@ -13,9 +13,9 @@ Three linked tables, collected from the Book-Crossing community in 2004:
 
 | File | Rows | Contents |
 |---|---|---|
-| `data/Books.zip` | 271,360 | ISBN, title, author, year, publisher |
-| `data/Users.zip` | 278,858 | user ID, location, age |
-| `data/Ratings.zip` | 1,149,780 | user ID, ISBN, rating from 0 to 10 (0 means no score) |
+| `Books.zip` | 271,360 | ISBN, title, author, year, publisher |
+| `Users.zip` | 278,858 | user ID, location, age |
+| `Ratings.zip` | 1,149,780 | user ID, ISBN, rating from 0 to 10 (0 means no score) |
 
 The files are zipped to fit GitHub's upload limit; pandas reads them directly.
 
